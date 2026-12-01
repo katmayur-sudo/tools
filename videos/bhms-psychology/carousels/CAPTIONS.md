@@ -167,3 +167,25 @@ Topper vs artist, genes vs ghar, EQ vs IQ: science ke jawab andar hain. Swipe ka
 🔔 Follow karo for more BHMS psychology
 
 #bhms #firstbhms #bhmspsychology #psychology #homoeopathy #intelligence #iq #emotionalintelligence #creativity #medicalstudents #examrevision #psychologynotes #homoeopathystudents #studygram
+
+## Motivation + learning: topics 50–55
+
+Paise de kar padhaya, to padhai se nafrat? 💰
+Slot machine, Bobo doll aur Gandhi-Einstein: science ke jawab andar hain. Swipe karo 👉
+
+🧠 BHMS Psychology: 5 exam topics, 19 slides
+✅ Motivation: drives vs goals, intrinsic vs extrinsic
+✅ Maslow ki hierarchy of needs (LAQ favourite!)
+✅ Classical aur operant conditioning: reinforcement vs punishment
+✅ Reinforcement schedules aur shaping
+✅ Bandura ka Bobo doll: observational learning
+✅ Seekhne ke 3 science-backed tareeke
+
+📝 Exam tip: Maslow ka pyramid diagram aur reinforcement/punishment table zaroor yaad karo. Slide 18 = poora cheat-sheet.
+
+💾 Save karo exam se pehle revise karne ke liye
+📤 Apne BHMS batchmate ko bhejo
+💬 Kaun sa topic samajh nahi aaya? Comment karo, uspe next post banayenge!
+🔔 Follow karo for more BHMS psychology
+
+#bhms #firstbhms #bhmspsychology #psychology #homoeopathy #motivation #maslow #learning #operantconditioning #medicalstudents #examrevision #psychologynotes #homoeopathystudents #studygram
