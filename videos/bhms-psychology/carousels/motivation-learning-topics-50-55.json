@@ -1,0 +1,398 @@
+{
+ "covers": [
+  50,
+  51,
+  53,
+  54,
+  55
+ ],
+ "outside_book": [
+  "topic 52 and 56 (rubrics) skipped: Repertory, not in the book",
+  "topic 55: methods of assessing learning are not in the book; the 'what helps learning' slide uses the book's memory chapter (spacing, overlearning, elaboration)"
+ ],
+ "slides": [
+  {
+   "k": "hook",
+   "c": "green",
+   "kick": "Motivation + Learning",
+   "title": "Paise de kar padhaya, to padhai se <em>nafrat</em>? 💰",
+   "qs": [
+    "Gandhi aur Einstein mein common kya tha?",
+    "Slot machine itni addictive kyun hai?",
+    "Bachche ne doll ko maara: kisse seekha?"
+   ],
+   "sub": "Science ke jawab andar hain. Swipe karo 👉",
+   "top": 780
+  },
+  {
+   "k": "list",
+   "c": "green",
+   "kick": "Is post mein",
+   "title": "5 exam topics, ek post",
+   "num": true,
+   "items": [
+    [
+     "Motivation aur uske types",
+     ""
+    ],
+    [
+     "Maslow ki hierarchy",
+     ""
+    ],
+    [
+     "Learning aur adaptation",
+     ""
+    ],
+    [
+     "Classical, operant, observational learning",
+     ""
+    ],
+    [
+     "Learning ko kya badhata hai",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "amber",
+   "kick": "Motivation",
+   "title": "Behaviour ka engine",
+   "items": [
+    [
+     "Definition",
+     "driving force jo behaviour shuru aur direct karti hai"
+    ],
+    [
+     "Biological motives",
+     "khana, paani, sex"
+    ],
+    [
+     "Personal / social motives",
+     "approval, achievement, risk lena ya bachna"
+    ]
+   ],
+   "exam": "SAQ: define motivation"
+  },
+  {
+   "k": "list",
+   "c": "amber",
+   "kick": "Types",
+   "title": "Drives vs goals",
+   "items": [
+    [
+     "Drive",
+     "body ka balance bigde to andar ka push: bhookh, pyaas"
+    ],
+    [
+     "Goal",
+     "jo end state hum paana chahte hain"
+    ],
+    [
+     "Kaam kaise",
+     "abhi ki state ko chahi gayi state se compare karke behaviour"
+    ]
+   ]
+  },
+  {
+   "k": "stat",
+   "c": "red",
+   "kick": "Jawab ✅ · Intrinsic vs extrinsic",
+   "stat": "💰↓",
+   "title": "Reward se <em>liking</em> kam ho sakti hai",
+   "items": [
+    [
+     "Overjustification",
+     "jo kaam bachche ko pasand tha, reward milne ke baad kam pasand aaya"
+    ],
+    [
+     "Better reward",
+     "taareef aur achievement ka ehsaas: andar se motivation"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "red",
+   "kick": "Intrinsic vs extrinsic",
+   "title": "Andar ki khushi vs bahar ka inaam",
+   "items": [
+    [
+     "Intrinsic",
+     "kaam khud mein mazedaar: andar se"
+    ],
+    [
+     "Extrinsic",
+     "paisa, prize, marks: bahar se"
+    ],
+    [
+     "Lesson",
+     "paise se marks badh sakte hain, par padhai se pyaar ghat sakta hai"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "purple",
+   "kick": "Maslow · Exam favourite",
+   "title": "Hierarchy of needs: neeche se upar",
+   "num": true,
+   "items": [
+    [
+     "Physiological",
+     "bhookh, pyaas"
+    ],
+    [
+     "Safety",
+     "suraksha"
+    ],
+    [
+     "Belongingness",
+     "apnapan, pyaar"
+    ],
+    [
+     "Self-esteem",
+     "izzat, aatmavishwas"
+    ],
+    [
+     "Self-actualization",
+     "apni poori potential tak pahunchna"
+    ]
+   ],
+   "exam": "LAQ: diagram banao"
+  },
+  {
+   "k": "list",
+   "c": "purple",
+   "kick": "Jawab ✅ · Self-actualized log",
+   "title": "Gandhi, Einstein, Lincoln mein common?",
+   "items": [
+    [
+     "Maslow ne inhe padha",
+     "Gandhi, Einstein, Lincoln, Martin Luther King, Helen Keller"
+    ],
+    [
+     "Traits",
+     "creative, spontaneous, kam par gehri dosti, confident"
+    ],
+    [
+     "Peak experiences",
+     "shaanti aur doosron se gehra judaav"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "blue",
+   "kick": "Learning",
+   "title": "Learning aur adaptation",
+   "items": [
+    [
+     "Learning",
+     "naya knowledge aur behaviour seekhna: sabse important human capacity"
+    ],
+    [
+     "Sabse basic form",
+     "conditioning: stimulus ko response se jodna"
+    ],
+    [
+     "Adaptation",
+     "seekh kar badalte mahaul mein fit hona"
+    ]
+   ],
+   "exam": "SAQ: define learning"
+  },
+  {
+   "k": "list",
+   "c": "blue",
+   "kick": "Type 1",
+   "title": "Classical conditioning (Pavlov)",
+   "items": [
+    [
+     "Kaise",
+     "neutral sound + khana → baad mein sirf sound par laar"
+    ],
+    [
+     "Rozmarra mein",
+     "advertising: product ko achhi feeling se jodna"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "pink",
+   "kick": "Type 2",
+   "title": "Operant conditioning: Thorndike + Skinner",
+   "items": [
+    [
+     "Law of effect",
+     "achha result → behaviour baar baar; bura result → kam"
+    ],
+    [
+     "Reinforcer",
+     "behaviour badhata hai"
+    ],
+    [
+     "Punisher",
+     "behaviour ghatata hai"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "pink",
+   "kick": "Exam table",
+   "title": "Positive / negative: add ya remove",
+   "num": true,
+   "items": [
+    [
+     "Positive reinforcement",
+     "achhi cheez do: A grade par prize"
+    ],
+    [
+     "Negative reinforcement",
+     "buri cheez hatao: painkiller se dard gaya"
+    ],
+    [
+     "Positive punishment",
+     "buri cheez do: class mein shararat par daant"
+    ],
+    [
+     "Negative punishment",
+     "achhi cheez chheeno: curfew tode to computer band"
+    ]
+   ],
+   "exam": "MCQ favourite"
+  },
+  {
+   "k": "stat",
+   "c": "pink",
+   "kick": "Jawab ✅ · Schedules",
+   "stat": "🎰",
+   "title": "Slot machine: <em>variable-ratio</em> schedule",
+   "items": [
+    [
+     "Fixed-ratio",
+     "har 10 sale par bonus"
+    ],
+    [
+     "Variable-ratio",
+     "average 20 baar mein jeet, par kab pata nahi: sabse addictive"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "pink",
+   "kick": "Shaping",
+   "title": "Dolphin ko trick kaise sikhate hain?",
+   "items": [
+    [
+     "Shaping",
+     "chhote-chhote steps (successive approximation) reward karke final behaviour tak"
+    ],
+    [
+     "Skinner ka rat",
+     "pehle bar ke paas aane par khana, phir chhoone par, phir dabane par"
+    ]
+   ]
+  },
+  {
+   "k": "stat",
+   "c": "amber",
+   "kick": "Jawab ✅ · Type 3",
+   "stat": "🪆",
+   "title": "Bobo doll: bachche ne <em>dekh</em> kar seekha",
+   "items": [
+    [
+     "Bandura",
+     "bachchon ne adult ko doll maarte dekha, phir khud wahi kiya"
+    ],
+    [
+     "Observational learning",
+     "dekh kar seekhna: live, film ya cartoon, sabse"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "amber",
+   "kick": "Insight",
+   "title": "Achanak \"aha!\" wala jawab",
+   "items": [
+    [
+     "Insight learning",
+     "problem ka hal achanak dimaag mein aa jaana"
+    ],
+    [
+     "Point",
+     "har learning sirf conditioning se explain nahi hoti"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "green",
+   "kick": "Kya learning badhata hai",
+   "title": "Seekhne ke 3 science-backed tareeke",
+   "items": [
+    [
+     "Spacing",
+     "roz thoda-thoda > last minute ratta"
+    ],
+    [
+     "Overlearning",
+     "aa jaane ke baad bhi practice"
+    ],
+    [
+     "Elaboration",
+     "meaning samjho, apne se jodo"
+    ]
+   ],
+   "exam": "SAQ: factors affecting learning"
+  },
+  {
+   "k": "list",
+   "c": "green",
+   "kick": "Exam cheat-sheet 📌",
+   "title": "Ek nazar mein revision",
+   "items": [
+    [
+     "Motivation",
+     "drives vs goals · intrinsic vs extrinsic · overjustification"
+    ],
+    [
+     "Maslow",
+     "physiological → safety → belonging → esteem → self-actualization"
+    ],
+    [
+     "Operant",
+     "law of effect · +/− reinforcement & punishment · schedules · shaping"
+    ],
+    [
+     "Observational",
+     "Bandura Bobo doll · insight learning"
+    ]
+   ]
+  },
+  {
+   "k": "outro",
+   "c": "green",
+   "follow": "Follow karo for more BHMS psychology 🔔",
+   "items": [
+    [
+     "💾 Save",
+     "exam se pehle revision ke liye"
+    ],
+    [
+     "📤 Share",
+     "apne BHMS batchmate ko bhejo"
+    ],
+    [
+     "💬 Comment",
+     "kaun sa topic next chahiye?"
+    ]
+   ]
+  }
+ ]
+}
