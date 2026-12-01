@@ -146,3 +146,24 @@ Brain ke tricks aur exam points andar hain. Swipe karo 👉
 🔔 Follow karo for more BHMS psychology
 
 #bhms #firstbhms #bhmspsychology #psychology #homoeopathy #perception #gestalt #opticalillusion #medicalstudents #examrevision #psychologynotes #homoeopathystudents #studygram
+
+## Intelligence + creativity: topics 44–48
+
+Kya IQ hi sab kuch hai? 🧠
+Topper vs artist, genes vs ghar, EQ vs IQ: science ke jawab andar hain. Swipe karo 👉
+
+🧠 BHMS Psychology: 5 exam topics, 17 slides
+✅ Intelligence, g factor aur IQ formula
+✅ Cattell, Sternberg aur Gardner ki theories
+✅ IQ: genes vs environment (twins data)
+✅ Emotional intelligence (EQ)
+✅ Creativity aur bell curve ke extremes
+
+📝 Exam tip: IQ formula (MA ÷ CA × 100) aur theories of intelligence SAQ/LAQ ke liye yaad karo. Slide 16 = poora cheat-sheet.
+
+💾 Save karo exam se pehle revise karne ke liye
+📤 Apne BHMS batchmate ko bhejo
+💬 Kaun sa topic samajh nahi aaya? Comment karo, uspe next post banayenge!
+🔔 Follow karo for more BHMS psychology
+
+#bhms #firstbhms #bhmspsychology #psychology #homoeopathy #intelligence #iq #emotionalintelligence #creativity #medicalstudents #examrevision #psychologynotes #homoeopathystudents #studygram
