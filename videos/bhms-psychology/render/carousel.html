@@ -61,9 +61,9 @@ window.show = (S, i, n) => {
     <div style="position:absolute;left:64px;right:64px;top:${S.top || 640}px">${S.qs.map((q, j) => `<div style="display:inline-block;margin:0 0 22px;padding:22px 30px;border-radius:28px 28px 28px 6px;background:${j % 2 ? "#151821" : "var(--acc)"};color:${j % 2 ? "#fff" : "#0B0D12"};font-family:'Inter Display';font-weight:800;font-size:44px;line-height:1.15;transform:rotate(${j % 2 ? 1.5 : -1.5}deg)">${q}</div><br>`).join("")}</div>
     <div class="d" style="position:absolute;left:64px;right:64px;bottom:150px;font-size:46px;color:rgba(255,255,255,.75)">${S.sub}</div>`;
   else if (S.k === "outro") body = `
-    <div style="position:absolute;left:0;right:0;top:150px;display:flex;justify-content:center"><img src="../assets/user/logo-full.png" onerror="this.remove()" style="width:330px;height:330px;border-radius:50%;box-shadow:0 0 0 6px rgba(255,255,255,.08),0 30px 80px rgba(0,0,0,.6)"></div>
-    <div class="d" style="position:absolute;left:64px;right:64px;top:520px;text-align:center;font-size:72px">Dr. Mayurakshi Katiyar</div>
-    <div style="position:absolute;left:64px;right:64px;top:610px;text-align:center;font-weight:800;font-size:38px;color:var(--acc)">BHMS · MD (Hom.) Scholar</div>
+    <div style="position:absolute;left:0;right:0;top:150px;display:flex;justify-content:center"><img src="../assets/user/logo-full.png" onerror="this.remove()" style="width:700px;border-radius:28px;box-shadow:0 30px 80px rgba(0,0,0,.6)"></div>
+    
+    <div style="position:absolute;left:64px;right:64px;top:580px;text-align:center;font-weight:800;font-size:42px;color:var(--acc)">BHMS · MD (Hom.) Scholar</div>
     <div class="card big" style="position:absolute;left:64px;right:64px;top:710px">${S.items.map(([h, t]) => `<div class="row"><div><div class="h">${h}</div><div class="t">${t}</div></div></div>`).join("")}</div>
     <div class="d" style="position:absolute;left:64px;right:64px;bottom:90px;text-align:center;font-size:46px;color:var(--acc)">${S.follow}</div>`;
   else if (S.k === "cover") body = `
