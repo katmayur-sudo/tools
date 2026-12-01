@@ -1,0 +1,348 @@
+{
+ "covers": [
+  44,
+  45,
+  46,
+  47,
+  48
+ ],
+ "outside_book": [
+  "topic 47 creativity: the book covers it only inside Sternberg's theory; the process and how to foster it are not in the book",
+  "'intellectual disability' replaces the book's outdated term 'mental retardation'"
+ ],
+ "slides": [
+  {
+   "k": "hook",
+   "c": "amber",
+   "kick": "Intelligence + Creativity",
+   "title": "Kya IQ hi sab kuch hai? 🧠",
+   "qs": [
+    "Topper aur artist: kaun zyada intelligent?",
+    "IQ genes se ya ghar se?",
+    "EQ kya IQ se zyada matter karta hai?"
+   ],
+   "sub": "Science ke jawab andar hain. Swipe karo 👉"
+  },
+  {
+   "k": "list",
+   "c": "amber",
+   "kick": "Is post mein",
+   "title": "5 exam topics, ek post",
+   "num": true,
+   "items": [
+    [
+     "Intelligence aur IQ",
+     ""
+    ],
+    [
+     "Theories of intelligence",
+     ""
+    ],
+    [
+     "Emotional intelligence",
+     ""
+    ],
+    [
+     "Creativity",
+     ""
+    ],
+    [
+     "Intelligence ke extremes",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "blue",
+   "kick": "Definition",
+   "title": "General intelligence: \"g\"",
+   "items": [
+    [
+     "Spearman ka g factor",
+     "sab intelligence tests mein common ek ability"
+    ],
+    [
+     "g mein kya aata hai",
+     "knowledge lena, abstract sochna, naye situation mein adapt karna, experience se seekhna"
+    ]
+   ],
+   "exam": "SAQ: define intelligence"
+  },
+  {
+   "k": "stat",
+   "c": "blue",
+   "kick": "IQ formula",
+   "stat": "IQ =",
+   "title": "Mental age ÷ real age <em>× 100</em>",
+   "items": [
+    [
+     "Example",
+     "8 saal ka bachcha, 10 saal jaisa perform: 10 ÷ 8 × 100 = 125"
+    ],
+    [
+     "Average",
+     "jo apni umar jaisa kare: IQ 100"
+    ]
+   ],
+   "exam": "MCQ favourite"
+  },
+  {
+   "k": "list",
+   "c": "blue",
+   "kick": "Achha test kaisa ho",
+   "title": "Measuring intelligence",
+   "items": [
+    [
+     "Reliable",
+     "baar-baar same result"
+    ],
+    [
+     "Valid",
+     "sach mein intelligence naape, kuch aur nahi"
+    ],
+    [
+     "Standardized",
+     "har umar ka average pehle se nikala"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "green",
+   "kick": "Theory · 1",
+   "title": "Cattell: fluid vs crystallized",
+   "items": [
+    [
+     "Fluid",
+     "naye problems solve karne ki ability: umar ke saath ghatti"
+    ],
+    [
+     "Crystallized",
+     "zindagi bhar jama knowledge: umar ke saath badhti"
+    ],
+    [
+     "Example",
+     "buzurg crossword mein jawanon jaise ya behtar"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "green",
+   "kick": "Theory · 2",
+   "title": "Sternberg: 3 tarah ki intelligence",
+   "num": true,
+   "items": [
+    [
+     "Analytical",
+     "ek sahi jawab wale problems: IQ test yahi naapte"
+    ],
+    [
+     "Creative",
+     "naye situation mein adapt, naye ideas"
+    ],
+    [
+     "Practical",
+     "rozmarra ke kaam: memo likhna, kaam baantna"
+    ]
+   ],
+   "exam": "LAQ: theories of intelligence"
+  },
+  {
+   "k": "list",
+   "c": "green",
+   "kick": "Theory · 3",
+   "title": "Gardner: 8 intelligences",
+   "items": [
+    [
+     "Linguistic · Logico-mathematical",
+     "bolna-likhna · logic aur maths"
+    ],
+    [
+     "Spatial · Musical",
+     "3D sochna · music"
+    ],
+    [
+     "Kinesthetic · Naturalistic",
+     "body movement · ped-paudhe, jaanwar"
+    ],
+    [
+     "Interpersonal · Intrapersonal",
+     "doosron ko samajhna · khud ko samajhna"
+    ]
+   ]
+  },
+  {
+   "k": "stat",
+   "c": "red",
+   "kick": "Jawab ✅",
+   "stat": "40–80%",
+   "title": "IQ ke fark ka hissa <em>genes</em> se",
+   "items": [
+    [
+     "Twins",
+     "identical r = .86 vs fraternal r = .60"
+    ],
+    [
+     "Parents",
+     "biological bachche r = .42 vs adopted r = .19"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "red",
+   "kick": "Par nurture bhi",
+   "title": "Ghar aur mahaul bhi IQ banata hai",
+   "items": [
+    [
+     "Same ghar",
+     "saath pale twins ka IQ zyada milta hai"
+    ],
+    [
+     "Early years",
+     "bachpan ka mahaul baad wale se zyada matter karta"
+    ],
+    [
+     "Garib ghar",
+     "wahan environment ka asar aur bhi zyada"
+    ]
+   ],
+   "exam": "SAQ: heredity vs environment"
+  },
+  {
+   "k": "list",
+   "c": "pink",
+   "kick": "EQ",
+   "title": "Emotional intelligence kya hai?",
+   "items": [
+    [
+     "Definition",
+     "emotions ko pehchanna, samajhna aur apne emotions control karna"
+    ],
+    [
+     "Gardner se link",
+     "interpersonal + intrapersonal intelligence"
+    ],
+    [
+     "Goleman",
+     "\"EQ IQ se zyada matter kar sakta hai\": famous book"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "pink",
+   "kick": "EQ test ka sawaal",
+   "title": "Aap kya jawab doge?",
+   "items": [
+    [
+     "Pehli baar sasural walon se milna",
+     "kaun sa mood madad karega?"
+    ],
+    [
+     "Contempt",
+     "kin do emotions ka mel hai? jawab: disgust + anger"
+    ]
+   ]
+  },
+  {
+   "k": "stat",
+   "c": "purple",
+   "kick": "Jawab ✅ · Creativity",
+   "stat": "🎨",
+   "title": "Creative log zyada IQ wale <em>nahi</em> hote",
+   "items": [
+    [
+     "Creativity",
+     "naye situation mein adapt karna aur naye ideas banana"
+    ],
+    [
+     "Research",
+     "creativity aur analytical IQ ka rishta kam; bade creative scientists/artists ka IQ zyada nahi"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "purple",
+   "kick": "Bell curve",
+   "title": "Zyadatar log beech mein",
+   "items": [
+    [
+     "Average",
+     "IQ 100; standard deviation ~15"
+    ],
+    [
+     "Gifted",
+     "IQ 130 se upar: ~2%"
+    ],
+    [
+     "Intellectual disability",
+     "IQ 70 se neeche: ~2%"
+    ]
+   ],
+   "exam": "MCQ: IQ cut-offs"
+  },
+  {
+   "k": "list",
+   "c": "amber",
+   "kick": "Extremes · special needs",
+   "title": "Dono kinaron ki zarooratein",
+   "items": [
+    [
+     "Low IQ (<70)",
+     "bachpan se deficits; khana-kapde, baat-cheet mein dikkat; log fayda utha sakte hain: protection chahiye"
+    ],
+    [
+     "Gifted (Terman study)",
+     "1,500 top 1% students, 70+ saal track: healthy aur well-adjusted, myth jhootha"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "c": "amber",
+   "kick": "Exam cheat-sheet 📌",
+   "title": "Ek nazar mein revision",
+   "items": [
+    [
+     "IQ",
+     "g factor · MA ÷ CA × 100 · reliable + valid"
+    ],
+    [
+     "Theories",
+     "Cattell fluid/crystallized · Sternberg 3 · Gardner 8"
+    ],
+    [
+     "Nature/nurture",
+     "genes 40–80% · twins .86 vs .60"
+    ],
+    [
+     "EQ · extremes",
+     "emotions samjho + control · 130 gifted · <70 ID"
+    ]
+   ]
+  },
+  {
+   "k": "outro",
+   "c": "amber",
+   "follow": "Follow karo for more BHMS psychology 🔔",
+   "items": [
+    [
+     "💾 Save",
+     "exam se pehle revision ke liye"
+    ],
+    [
+     "📤 Share",
+     "apne BHMS batchmate ko bhejo"
+    ],
+    [
+     "💬 Comment",
+     "kaun sa topic next chahiye?"
+    ]
+   ]
+  }
+ ]
+}
