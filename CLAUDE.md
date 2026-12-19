@@ -57,9 +57,3 @@ Use these whenever the request matches. They load automatically from this repo.
 When the owner uploads a new skill (zip or folder), read every file before installing, then put
 it in `.claude/skills/<name>/` in this repo (not `~/.claude/skills`, which cloud sessions lose),
 add it to this list, and merge it to `main` so every new session has it.
-
-## Homoeopathy research source
-
-- For homoeopathy research questions, go through `notes/homoeopathy/homoeopathy-research-india-2021-2026-with-links.xlsx`
-  first (sheets: Materia Medica, Repertory, Practice of Medicine, Homoeopathic Pharmacy, Organon,
-  CCRH papers, CCRH IJRH; each row has year, title, authors, journal and link). Read it with openpyxl.
